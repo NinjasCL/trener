@@ -4,7 +4,7 @@ This was a project originally made for _Software Construction_ undergraduate cou
 
 ## Merval Metro System
 
-http://www.merval.cl[Merval (Metro Valparaíso)] is a train/metro system that travels between https://en.wikipedia.org/wiki/Valpara%C3%ADso[Valparaíso] to https://en.wikipedia.org/wiki/Limache[Limache].
+https://ninjascl.github.io/merval/[Merval (Metro Valparaíso)] is a train/metro system that travels between https://en.wikipedia.org/wiki/Valpara%C3%ADso[Valparaíso] to https://en.wikipedia.org/wiki/Limache[Limache].
 
 ## Requirements
 
